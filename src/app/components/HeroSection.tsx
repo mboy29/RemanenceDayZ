@@ -27,7 +27,7 @@ export function HeroBackground({ imageUrl, imageAlt }: { imageUrl: string, image
   
     return (
       <motion.div
-        className="absolute inset-0 z-0"
+        className="absolute -inset-6 z-0"
         style={{
           x: mousePosition.x,
           y: mousePosition.y

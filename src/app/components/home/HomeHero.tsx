@@ -92,6 +92,9 @@ function HeroSubtitle() {
   * @param none
   */
 function HeroConnectionInfo() {
+  const address = getServerAddress();
+  if (!address) return null;
+
   return (
     <motion.div
       initial={{ opacity: 0 }}
@@ -100,7 +103,7 @@ function HeroConnectionInfo() {
       className="mt-6 text-[#746f5c]"
       style={{ fontFamily: "'Roboto Condensed', sans-serif", fontSize: '12px' }}
     >
-      IP: {getServerAddress()}
+      IP: {address}
     </motion.div>
   )
 }

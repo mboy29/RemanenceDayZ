@@ -3,12 +3,12 @@
  * @description Lecture des métadonnées serveur / Discord depuis les variables d’environnement Vite (`import.meta.env`).
  */
 
-const SERVER_NAME = import.meta.env.VITE_SERVER_NAME;
+const SERVER_NAME = import.meta.env.VITE_SERVER_NAME?.trim() || 'Rémanence';
 const SERVER_IP = import.meta.env.VITE_SERVER_IP;
 const SERVER_PORT = import.meta.env.VITE_SERVER_PORT;
 /** Exposé au client Vite : préfixe `VITE_` obligatoire. */
 const DISCORD_INVITE_URL = import.meta.env.VITE_DISCORD_INVITE_URL;
-const SERVER_STATE = import.meta.env.SERVER_STATE;
+const SERVER_STATE = import.meta.env.VITE_SERVER_STATE ?? '';
 
 /**
  * @description Indique si le serveur est considéré comme en ligne (stub).
@@ -37,7 +37,7 @@ function getServerAddress(): string {
 
 /**
  * @description Nom public du serveur (navbar, routes).
- * @returns {string} `VITE_SERVER_NAME`.
+ * @returns {string} `VITE_SERVER_NAME`, ou « Rémanence » si non défini.
  */
 function getServerName(): string {
   return SERVER_NAME;
@@ -53,10 +53,9 @@ function getDiscordInviteUrl(): string {
 
 /**
  * @description État du serveur brut depuis l’env (debug / futur bandeau).
- * @returns {string} `SERVER_STATE`.
+ * @returns {string} `VITE_SERVER_STATE` (chaîne vide si non définie).
  */
 function getServerState(): string {
-  console.log("->", SERVER_STATE);
   return SERVER_STATE;
 }
 

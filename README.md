@@ -30,9 +30,31 @@ I designed the interface (art direction and mockups) and developed the front-end
 | **Dev blog** | Placeholder for the upcoming development news |
 
 > This repository is the public portfolio version of a collaborative project; the original repository is kept private.
+>
+> Faction names and emblems come from the universe the server is based on and belong to their respective owners.
 
-<!-- Add 2 or 3 screenshots here (home, lore, factions): they are the first thing a visitor looks at. -->
-<!-- <div align="center"><img src="docs/home.png" alt="Rémanence home page" width="720"></div> -->
+<div align="center">
+  <img src="docs/home.jpg" alt="Home page: hero with server status and Discord call to action" width="100%">
+</div>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/lore-hero.jpg" alt="Lore page: classified report hero"></td>
+    <td width="50%"><img src="docs/lore-report.jpg" alt="Lore page: report index and observation sheet"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Lore: the "classified report" entrance</sub></td>
+    <td align="center"><sub>Lore: report index and observation sheet</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/factions.jpg" alt="Factions page: faction carousel"></td>
+    <td width="50%"><img src="docs/footer.jpg" alt="Call to action and footer"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Factions: carousel with emblem navigation</sub></td>
+    <td align="center"><sub>Call to action and footer</sub></td>
+  </tr>
+</table>
 
 ---
 
@@ -64,7 +86,8 @@ npm run dev             # http://localhost:5173
 
 | Variable | Description |
 |---|---|
-| `VITE_SERVER_NAME` | Server name shown in the navbar and pages |
+| `VITE_SERVER_NAME` | Server name shown in the navbar and pages (defaults to « Rémanence ») |
+| `VITE_SERVER_STATE` | Status label shown in the home hero, e.g. BETA |
 | `VITE_SERVER_IP`, `VITE_SERVER_PORT` | Game server address shown to players |
 | `VITE_DISCORD_INVITE_URL` | Invitation link to the community Discord |
 
