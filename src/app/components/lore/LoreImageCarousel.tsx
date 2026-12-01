@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { cn } from '../ui/utils';
+import { cn } from '@/lib/utils';
 import { LoreCorruptImage } from './LoreCorruptImage';
 
 const FALLBACK_IMAGES = [

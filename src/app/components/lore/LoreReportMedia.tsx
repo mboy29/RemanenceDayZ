@@ -5,7 +5,7 @@
 import type { ReactNode } from 'react';
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { cn } from '../ui/utils';
+import { cn } from '@/lib/utils';
 import type { LoreFigureSpec } from './lore.types';
 import { LORE_BODY_FONT } from './loreReportConstants';
 import { LoreCorruptImage } from './LoreCorruptImage';

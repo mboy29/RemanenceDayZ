@@ -5,7 +5,7 @@
 import type { ReactNode } from 'react';
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { cn } from '../ui/utils';
+import { cn } from '@/lib/utils';
 import { loreDocument } from './lore.config';
 import type {
   LoreBulletSection,

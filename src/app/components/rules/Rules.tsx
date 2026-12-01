@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import { AlertTriangle, ChevronDown, ChevronRight } from 'lucide-react';
 import { rulesData, type Rule, type RuleCategoryIconId } from './rules.config';
 import { RuleCategoryIcon } from './ruleCategoryIcons';
-import { cn } from '../ui/utils';
+import { cn } from '@/lib/utils';
 import { Section } from '../Section';
 import { RULES_ANCHOR_ID } from './rulesAnchor';
 

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
-import { cn } from '../ui/utils';
+import { cn } from '@/lib/utils';
 
 const delay = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 

@@ -7,7 +7,7 @@ import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import type { ReactNode } from 'react';
 import { useRef } from 'react';
-import { cn } from './ui/utils';
+import { cn } from '@/lib/utils';
 
 /**
  * @param title - Titre Teko (optionnel).

@@ -13,7 +13,7 @@ import {
   type RefObject,
 } from 'react';
 import { FolderOpen } from 'lucide-react';
-import { cn } from '../ui/utils';
+import { cn } from '@/lib/utils';
 import { loreDocument } from './lore.config';
 import {
   LORE_RAPPORT_ANNEXE_ID,

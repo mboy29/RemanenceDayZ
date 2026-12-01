@@ -5,7 +5,7 @@
 
 import { Link, NavLink } from 'react-router';
 import { getHomeRoute, getNavRoutes } from '../routes/routes.config';
-import { cn } from './ui/utils';
+import { cn } from '@/lib/utils';
 
 /**
  * @returns {JSX.Element} En-tête `<header>` avec `<nav>` principal.

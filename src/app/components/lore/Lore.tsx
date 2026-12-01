@@ -6,7 +6,7 @@
 import { motion } from 'framer-motion';
 import type { ReactNode } from 'react';
 import { FileText, Lock, MapPin, Radio, User } from 'lucide-react';
-import { cn } from '../ui/utils';
+import { cn } from '@/lib/utils';
 import { loreDocument } from './lore.config';
 import {
   LORE_ANCHOR_ID,

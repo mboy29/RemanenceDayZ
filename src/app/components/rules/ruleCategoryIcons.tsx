@@ -18,7 +18,7 @@ import {
   Video,
 } from 'lucide-react';
 import type { RuleCategoryIconId } from './rules.config';
-import { cn } from '../ui/utils';
+import { cn } from '@/lib/utils';
 
 const RULE_CATEGORY_ICONS: Record<RuleCategoryIconId, LucideIcon> = {
   respect: Handshake,
